@@ -1,1 +1,0 @@
-ALTER TABLE enquiries ADD COLUMN agent_email VARCHAR(255) NULL;
