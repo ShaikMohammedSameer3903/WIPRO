@@ -12,14 +12,14 @@ PART 1: BACKEND - SPRING BOOT AND MICROSERVICES (DAYS 01 TO 13)
 ------------------------------------------------------------
 
 Day 01 - Spring REST API + JWT Login
-Folder: WTN-FullStack-Practice\Day-01-Spring-REST
+Folder: Lab Practice Exercises\Day-01-Spring-REST
 Port: 8082
 Database: MySQL studentdb (reads DB_USERNAME, DB_PASSWORD, ADMIN_PASSWORD, JWT_SECRET from Day-01-Spring-REST\.env)
 
 Steps to run:
 1. Make sure MySQL is running on port 3306.
 2. Open PowerShell and run:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-01-Spring-REST
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-01-Spring-REST
    .\mvnw.cmd spring-boot:run
 3. Open Swagger in browser:
    http://localhost:8082/swagger-ui/index.html
@@ -29,7 +29,7 @@ Steps to run:
 
 
 Day 02 - Spring Data JPA and MySQL
-Folder: WTN-FullStack-Practice\Day-02-Spring-Data-JPA
+Folder: Lab Practice Exercises\Day-02-Spring-Data-JPA
 Port: 8082
 Database: MySQL studentdb
 
@@ -37,7 +37,7 @@ Steps to run:
 1. First time only: Open MySQL Workbench, connect to localhost:3306, and run src\studentdb.sql and src\sample-data.sql.
 2. Stop Day 01 if it is still using port 8082.
 3. Open PowerShell and run (put your actual MySQL password):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-02-Spring-Data-JPA
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-02-Spring-Data-JPA
    $env:DB_PASSWORD="your_mysql_password"
    .\mvnw.cmd spring-boot:run
 4. Test repository endpoints in Postman on http://localhost:8082.
@@ -46,13 +46,13 @@ Steps to run:
 
 
 Day 03 - Spring Data JPA Advanced (Pagination, Sorting, Relationships, JPQL)
-Folder: WTN-FullStack-Practice\Day-03-JPA-Advanced
+Folder: Lab Practice Exercises\Day-03-JPA-Advanced
 Port: 8083
 Database: H2 in-memory (day03db) works directly without MySQL. (If you want MySQL, add --spring.profiles.active=mysql)
 
 Steps to run:
 1. Open PowerShell and run:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-03-JPA-Advanced
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-03-JPA-Advanced
    .\mvnw.cmd spring-boot:run
 2. Test in browser or Postman:
    http://localhost:8083/api/advanced/students?page=0&size=5&sortBy=marks
@@ -62,13 +62,13 @@ Steps to run:
 
 
 Day 04 - Exception Handling and REST Validation
-Folder: WTN-FullStack-Practice\Day-04-Exception-Handling
+Folder: Lab Practice Exercises\Day-04-Exception-Handling
 Port: 8084
 Database: H2 in-memory (day04db)
 
 Steps to run:
 1. Open PowerShell and run:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-04-Exception-Handling
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-04-Exception-Handling
    .\mvnw.cmd spring-boot:run
 2. Test in Postman by sending invalid data (empty name, bad email, marks like 150) to http://localhost:8084 to see the custom error JSON responses.
 3. To run tests:
@@ -76,24 +76,24 @@ Steps to run:
 
 
 Day 05 - Spring Testing (JUnit 5, Mockito, MockMvc)
-Folder: WTN-FullStack-Practice\Day-05-Spring-Testing
+Folder: Lab Practice Exercises\Day-05-Spring-Testing
 Port: 8085 (mostly test suite)
 
 Steps to run:
 1. Open PowerShell and run:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-05-Spring-Testing
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-05-Spring-Testing
    .\mvnw.cmd test
 2. Check that all unit and MockMvc tests pass.
 
 
 Day 06 - OpenAPI and Swagger UI
-Folder: WTN-FullStack-Practice\Day-06-OpenAPI-Swagger
+Folder: Lab Practice Exercises\Day-06-OpenAPI-Swagger
 Port: 8086
 Database: H2 in-memory (day06db)
 
 Steps to run:
 1. Open PowerShell and run:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-06-OpenAPI-Swagger
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-06-OpenAPI-Swagger
    .\mvnw.cmd spring-boot:run
 2. Open Swagger UI in browser:
    http://localhost:8086/swagger-ui.html
@@ -103,14 +103,14 @@ Steps to run:
 
 
 Day 07 - Introduction to Microservices (Monolith App)
-Folder: WTN-FullStack-Practice\Day-07-Intro-Microservices\src
+Folder: Lab Practice Exercises\Day-07-Intro-Microservices\src
 Port: 8080
 Database: H2 in-memory (monolith_db)
 
 Steps to run:
 1. Make sure nothing else is using port 8080.
 2. Open PowerShell and run:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-07-Intro-Microservices\src
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-07-Intro-Microservices\src
    .\mvnw.cmd spring-boot:run
 3. Test Student, Course, Marks, Department endpoints on http://localhost:8080.
 4. To run tests:
@@ -118,62 +118,62 @@ Steps to run:
 
 
 Day 08 - Convert Monolith into 3 Microservices
-Folder: WTN-FullStack-Practice\Day-08-Convert-To-Microservices\src
+Folder: Lab Practice Exercises\Day-08-Convert-To-Microservices\src
 Database: H2 in-memory per service
 
 Steps to run (use 3 separate PowerShell windows):
 1. Window 1 (Student Service on port 8081):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-08-Convert-To-Microservices\src\student-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-08-Convert-To-Microservices\src\student-service
    .\mvnw.cmd spring-boot:run
 2. Window 2 (Course Service on port 8082):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-08-Convert-To-Microservices\src\course-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-08-Convert-To-Microservices\src\course-service
    .\mvnw.cmd spring-boot:run
 3. Window 3 (Marks Service on port 8083):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-08-Convert-To-Microservices\src\marks-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-08-Convert-To-Microservices\src\marks-service
    .\mvnw.cmd spring-boot:run
 4. Test each port separately in Postman (8081, 8082, 8083).
 
 
 Day 09 - Eureka Server and OpenFeign
-Folder: WTN-FullStack-Practice\Day-09-Eureka-OpenFeign\src
+Folder: Lab Practice Exercises\Day-09-Eureka-OpenFeign\src
 Database: H2 in-memory per service
 
 Steps to run (start Eureka first, use 4 PowerShell windows):
 1. Window 1 (Eureka Server on port 8761):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-09-Eureka-OpenFeign\src\eureka-server
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-09-Eureka-OpenFeign\src\eureka-server
    .\mvnw.cmd spring-boot:run
    Wait until Eureka starts, then open http://localhost:8761 in browser.
 2. Window 2 (Student Service on 8081):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-09-Eureka-OpenFeign\src\student-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-09-Eureka-OpenFeign\src\student-service
    .\mvnw.cmd spring-boot:run
 3. Window 3 (Course Service on 8082):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-09-Eureka-OpenFeign\src\course-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-09-Eureka-OpenFeign\src\course-service
    .\mvnw.cmd spring-boot:run
 4. Window 4 (Marks Service on 8083):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-09-Eureka-OpenFeign\src\marks-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-09-Eureka-OpenFeign\src\marks-service
    .\mvnw.cmd spring-boot:run
 5. Refresh http://localhost:8761 and confirm all 3 services show UP.
 
 
 Day 10 - Spring Cloud Gateway
-Folder: WTN-FullStack-Practice\Day-10-Spring-Cloud-Gateway\src
+Folder: Lab Practice Exercises\Day-10-Spring-Cloud-Gateway\src
 Port: 8080
 
 Steps to run:
 1. Open PowerShell and run:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-10-Spring-Cloud-Gateway\src
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-10-Spring-Cloud-Gateway\src
    .\mvnw.cmd spring-boot:run
 2. Send requests through http://localhost:8080 when Eureka and the services from Day 09 are running.
 
 
 Day 11 - Circuit Breaker using Resilience4J
-Folder: WTN-FullStack-Practice\Day-11-Resilience4J-CircuitBreaker\src\student-service
+Folder: Lab Practice Exercises\Day-11-Resilience4J-CircuitBreaker\src\student-service
 Port: 8081
 
 Steps to run:
 1. Start Day 09 Eureka (8761) and Day 09 Course Service (8082) if testing live service calls.
 2. Start Day 11 Student Service:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-11-Resilience4J-CircuitBreaker\src\student-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-11-Resilience4J-CircuitBreaker\src\student-service
    .\mvnw.cmd spring-boot:run
 3. Stop Course Service (8082) and hit Student endpoints repeatedly to watch the circuit breaker switch from CLOSED to OPEN and return the fallback response.
 4. To run tests:
@@ -181,28 +181,28 @@ Steps to run:
 
 
 Day 12 - Event-Driven Microservices using Apache Kafka
-Folder: WTN-FullStack-Practice\Day-12-Kafka-Events\src
+Folder: Lab Practice Exercises\Day-12-Kafka-Events\src
 
 Steps to run:
 1. Open Docker Desktop and start Kafka + Zookeeper:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Capstone-Project
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Capstone-Project
    docker compose up -d zookeeper kafka
 2. Window 1 (Marks Consumer on 8083):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-12-Kafka-Events\src\marks-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-12-Kafka-Events\src\marks-service
    .\mvnw.cmd spring-boot:run
 3. Window 2 (Student Producer on 8081):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-12-Kafka-Events\src\student-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-12-Kafka-Events\src\student-service
    .\mvnw.cmd spring-boot:run
 4. Create a student via POST on port 8081 and check the Marks Service terminal log for the consumed student-events message.
 
 
 Day 13 - GenAI and Backend Evaluation
-Folder: WTN-FullStack-Practice\Day-13-GenAI-Backend-Evaluation\src\student-api-evaluation
+Folder: Lab Practice Exercises\Day-13-GenAI-Backend-Evaluation\src\student-api-evaluation
 Port: 8084
 
 Steps to run:
 1. Open PowerShell and run:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-13-GenAI-Backend-Evaluation\src\student-api-evaluation
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-13-GenAI-Backend-Evaluation\src\student-api-evaluation
    .\mvnw.cmd spring-boot:run
 2. To run tests:
    .\mvnw.cmd test -B -o
@@ -218,70 +218,70 @@ Stop the previous React terminal with Ctrl + C before starting the next day.
 If node_modules is not installed in a day's folder yet, run "npm install" once first.
 
 Day 14 - React Setup
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-14-React-Setup
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-14-React-Setup
 npm run dev
 Open http://localhost:5173
 
 Day 15 - React Components, Sky-Glass UI, 8-Semester CGPA Tracker
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-15-React-Components
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-15-React-Components
 npm run dev
 Open http://localhost:5173
 
 Day 16 - React Props, State, Marks Calculator and Search
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-16-React-Props-State
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-16-React-Props-State
 npm run dev
 Open http://localhost:5173
 
 Day 17 - React Events, useRef, and useEffect Lifecycle
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-17-React-Events-Refs-Lifecycle
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-17-React-Events-Refs-Lifecycle
 npm run dev
 Open http://localhost:5173
 
 Day 18 - Controlled and Uncontrolled Forms + Validation
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-18-React-Forms
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-18-React-Forms
 npm run dev
 Open http://localhost:5173
 
 Day 19 - Higher Order Components (withLogger) and Render Props
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-19-React-HOC-RenderProps
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-19-React-HOC-RenderProps
 npm run dev
 Open http://localhost:5173
 
 Day 20 - Context API, React Router and Protected Routes
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-20-React-Context-Router
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-20-React-Context-Router
 npm run dev
 Open http://localhost:5173
 
 Day 21 - Nested Routing and Node.js HTTP Server
 This day has both a Node.js server (port 4000) and a React frontend (port 5173).
 1. Window 1 (Node HTTP Student JSON Server on 4000):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-21-React-Routing-NodeJS
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-21-React-Routing-NodeJS
    npm run server
    Check in browser: http://localhost:4000/students
    You can also run the Node demos (modules, buffers, fs, streams):
    npm run demo:node
 2. Window 2 (React App on 5173):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-21-React-Routing-NodeJS
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-21-React-Routing-NodeJS
    npm run dev
    Open http://localhost:5173
 
 Day 22 - React + Spring Boot Backend Integration
 This app connects to Day 01 Spring Boot REST API on port 8082.
 1. Window 1 (start Day 01 backend first):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-01-Spring-REST
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-01-Spring-REST
    .\mvnw.cmd spring-boot:run
 2. Window 2 (start Day 22 frontend):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-22-React-Backend-Integration
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-22-React-Backend-Integration
    npm run dev
 3. Open http://localhost:5173, log in using your Day 01 admin account, and test add, update, delete, and search.
 
 Day 23 - React Student Management Mini Project
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-23-React-Mini-Project
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-23-React-Mini-Project
 npm run dev
 Open http://localhost:5173
 
 Day 24 - TypeScript Fundamentals (Classes, Inheritance, Interfaces)
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-24-TypeScript
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-24-TypeScript
 npm start
 This compiles the TypeScript files with tsc and runs dist\index.js right inside PowerShell.
 
@@ -296,69 +296,69 @@ Stop the previous Angular server with Ctrl + C before starting another day.
 If a folder does not have node_modules yet, run "npm install" once before "npm start".
 
 Day 25 - Angular CLI and Standalone Components
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-25-Angular-CLI
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-25-Angular-CLI
 npm start
 Open http://localhost:4200
 
 Day 26 - Angular Components and Data Binding
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-26-Angular-Data-Binding
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-26-Angular-Data-Binding
 npm start
 Open http://localhost:4200
 
 Day 27 - Directives (@if, @for, @switch, ngClass, ngStyle) and Pipes
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-27-Angular-Directives-Pipes
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-27-Angular-Directives-Pipes
 npm start
 Open http://localhost:4200
 
 Day 28 - Nested Components (@Input, @Output, EventEmitter)
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-28-Angular-Component-Communication
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-28-Angular-Component-Communication
 npm start
 Open http://localhost:4200
 
 Day 29 - Angular Component Lifecycle Methods
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-29-Angular-Lifecycle
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-29-Angular-Lifecycle
 npm start
 Open http://localhost:4200 and press F12 -> Console to see all 8 lifecycle hooks log.
 
 Day 30 - Angular Services and Dependency Injection
-cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-30-Angular-Services-DI
+cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-30-Angular-Services-DI
 npm start
 Open http://localhost:4200
 
 Day 31 - Angular Routing and HttpClient REST Integration
 Connects to Day 01 Spring Boot backend on port 8082.
 1. Window 1 (Backend):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-01-Spring-REST
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-01-Spring-REST
    .\mvnw.cmd spring-boot:run
 2. Window 2 (Angular):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-31-Angular-Routing-HTTP
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-31-Angular-Routing-HTTP
    npm start
 3. Open http://localhost:4200, log in with Day 01 admin credentials, and test Browse Students / Add Student.
 
 Day 32 - Template-Driven Forms vs Reactive Forms + Validation
 Connects to Day 01 Spring Boot backend on port 8082 if submitting to backend.
 1. Window 1 (Backend):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-01-Spring-REST
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-01-Spring-REST
    .\mvnw.cmd spring-boot:run
 2. Window 2 (Angular):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-32-Angular-Forms
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-32-Angular-Forms
    npm start
 3. Open http://localhost:4200 and test both forms and validation errors.
 
 Day 33 - Angular Material Student Management Dashboard
 Connects to Day 01 Spring Boot backend on port 8082.
 1. Window 1 (Backend):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-01-Spring-REST
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-01-Spring-REST
    .\mvnw.cmd spring-boot:run
 2. Window 2 (Angular):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Day-33-Angular-Material-Evaluation
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Day-33-Angular-Material-Evaluation
    npm start
 3. Open http://localhost:4200, sign in on the left sidebar, and test MatTable sorting, pagination, search, Add Student dialog, Edit, and Delete.
 
 
 ------------------------------------------------------------
 PART 4: CAPSTONE PROJECT A - STUDENT MANAGEMENT MICROSERVICES
-Folder: WTN-FullStack-Practice\Capstone-Project
+Folder: Lab Practice Exercises\Capstone-Project
 ------------------------------------------------------------
 
 Ports used:
@@ -386,30 +386,30 @@ Open Docker Desktop and wait until Engine is running.
 
 Step 3 - Quickest way to start everything on your computer:
 If you have the local start-all.ps1 script in Capstone-Project:
-  cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Capstone-Project
+  cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Capstone-Project
   .\start-all.ps1
 
 Or start each terminal manually in order:
 1. Kafka:
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Capstone-Project
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Capstone-Project
    docker compose up -d zookeeper kafka
 2. Eureka Server (wait until port 8761 is open before starting others):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Capstone-Project\eureka-server
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Capstone-Project\eureka-server
    .\mvnw.cmd -o spring-boot:run
 3. Student Service (port 8081):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Capstone-Project\student-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Capstone-Project\student-service
    .\mvnw.cmd -o spring-boot:run
 4. Course Service (port 8082):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Capstone-Project\course-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Capstone-Project\course-service
    .\mvnw.cmd -o spring-boot:run
 5. Marks Service (port 8083):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Capstone-Project\marks-service
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Capstone-Project\marks-service
    .\mvnw.cmd -o spring-boot:run
 6. API Gateway (port 8090):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Capstone-Project\api-gateway
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Capstone-Project\api-gateway
    .\mvnw.cmd -o spring-boot:run
 7. React Frontend (port 5173):
-   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\WTN-FullStack-Practice\Capstone-Project\frontend
+   cd C:\Users\shaik\OneDrive\Desktop\wipro_tr\Lab Practice Exercises\Capstone-Project\frontend
    copy .env.example .env
    npm run dev -- --host 127.0.0.1
 
@@ -443,7 +443,7 @@ Step 6 - Run offline unit tests for all 5 services + frontend:
 
 ------------------------------------------------------------
 PART 5: CAPSTONE PROJECT B - ESTATEHUB REAL ESTATE PLATFORM
-Folder: WIPRO\wipro_capstrong
+Folder: WIPRO\Capstone Project
 ------------------------------------------------------------
 
 Ports used:
@@ -454,13 +454,13 @@ Ports used:
 Option A - Easiest way (Docker Compose):
 1. Open Docker Desktop.
 2. Run:
-   cd wipro_capstrong
+   cd Capstone Project
    copy .env.example .env
    docker compose up --build
 3. Open http://localhost:5174
 
 Option B - Run locally with Windows MySQL (port 3306):
-1. Run wipro_capstrong\database\init\01-create-databases.sql in MySQL Workbench.
+1. Run Capstone Project\database\init\01-create-databases.sql in MySQL Workbench.
 2. Copy .env.example to backend\.env and fill in DB_PASSWORD (use service-specific port variables like AUTH_SERVICE_PORT=9001, do not set a global SERVER_PORT).
 3. Build backend JARs:
    cd backend
