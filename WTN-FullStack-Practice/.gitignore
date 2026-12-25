@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Environment variables & secrets
+.env
+**/.env
+.env.local
+.env.*.local
+application-local.properties
+
+# Backend / Java / Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+
+# Frontend / Node / Angular
+**/node_modules/
+**/dist/
+**/.vite/
+**/.angular/
+
+# Documentation
+*.md
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+**/.classpath
+**/.project
+**/.settings/
+.DS_Store
+Thumbs.db
