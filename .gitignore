@@ -1,0 +1,44 @@
+# Logs
+logs/
+**/logs/
+*.log
+npm-debug.log*
+
+# Environment variables & secrets
+.env
+**/.env
+.env.local
+.env.*.local
+application-local.properties
+
+# Backend / Java / Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+
+# Frontend / Node / Angular
+**/node_modules/
+**/dist/
+**/.vite/
+**/.angular/
+
+# AI / Tooling & Documentation
+*.md
+.agents/
+**/.agents/
+.specify/
+**/.specify/
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.metadata/
+.settings/
+**/.classpath
+**/.project
+**/.settings/
+.DS_Store
+Thumbs.db
