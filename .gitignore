@@ -24,12 +24,16 @@ application-local.properties
 **/.vite/
 **/.angular/
 
-# AI / Tooling & Documentation
+# AI / Tooling, Documentation & local helper scripts
 *.md
 .agents/
 **/.agents/
 .specify/
 **/.specify/
+start-all.ps1
+stop-all.ps1
+start-backend.ps1
+stop-backend.ps1
 
 # IDE & OS
 .idea/
